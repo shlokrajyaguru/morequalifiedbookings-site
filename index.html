@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MoreQualifiedBookingsAI | Book more jobs from the leads you already get</title>
 <meta name="description" content="AI automation for HVAC, plumbing and roofing companies. Reply to every lead in under a minute, never miss a call, follow up on every quote, and book more qualified jobs.">
+<link rel="icon" href="data:,">
 <meta property="og:title" content="MoreQualifiedBookingsAI">
 <meta property="og:description" content="Every lead answered. Every quote followed up. More qualified bookings for home service companies.">
 <meta name="theme-color" content="#fafaf7">
@@ -45,86 +46,109 @@
   </div>
 </section>
 
-<section id="day" class="section">
+<section id="day" class="section day">
   <div class="wrap">
     <p class="eyebrow">How it works</p>
     <h2>A day with it running</h2>
-    <p class="sub">You stay on the job. Everything else keeps moving.</p>
+    <p class="sub">You stay on the job. Everything else keeps moving. Keep scrolling to follow the day.</p>
+  </div>
 
-    <div class="timeline" id="timeline">
-      <div class="rail"><div class="rail-fill" id="railFill"></div></div>
-
-      <article class="tl">
-        <time>7:00 AM</time>
-        <div>
-          <h3>You're on a job site</h3>
-          <p>You're with a customer, hands full, phone in your pocket. That is exactly when most owners lose leads.</p>
-        </div>
-      </article>
-
-      <article class="tl">
-        <time>7:30 AM</time>
-        <div>
-          <h3>New leads get an instant reply</h3>
-          <p>Someone clicks your website or your Google or Meta ad. A workflow trained on your services texts them within seconds, and handles several leads at once to book an appointment.</p>
-        </div>
-      </article>
-
-      <article class="tl">
-        <time>8:00 AM</time>
-        <div>
-          <h3>Appointments land on your calendar</h3>
-          <p>Two qualified leads are booked for a follow-up call or inspection, with their details attached.</p>
-        </div>
-      </article>
-
-      <article class="tl">
-        <time>9:30 AM</time>
-        <div>
-          <h3>Quotes that went quiet get followed up</h3>
-          <p>Estimates with no response get a polite, well-timed follow-up in your voice, so interested customers don't slip away.</p>
-        </div>
-      </article>
-
-      <article class="tl">
-        <time>11:30 AM</time>
-        <div>
-          <h3>The phone rings and someone answers</h3>
-          <p>An AI voice receptionist picks up when you can't, talks to the caller, and books the appointment. It's that natural, and you'll hear it yourself on the call.</p>
-        </div>
-      </article>
-
-      <article class="tl">
-        <time>12:30 PM</time>
-        <div>
-          <h3>A briefing arrives over lunch</h3>
-          <p>A short summary on your phone: new leads, bookings made, and anything that needs you.</p>
-        </div>
-      </article>
-
-      <article class="tl">
-        <time>2:00 PM</time>
-        <div>
-          <h3>The right person gets sent</h3>
-          <p>If you and one technician are tied up, the system assigns another through Slack or Discord based on your calendar. High-value jobs are escalated to you. All of it is set up around how you already work.</p>
-        </div>
-      </article>
-
-      <article class="tl">
-        <time>4:00 PM</time>
-        <div>
-          <h3>One dashboard, the full picture</h3>
-          <p>See open leads, the dollar value of quotes out and in progress, full conversation summaries, and follow-ups you can handle yourself or hand to the AI.</p>
-        </div>
-      </article>
-
-      <article class="tl">
-        <time>6:00 PM</time>
-        <div>
-          <h3>Tomorrow's outreach is drafted</h3>
-          <p>Referral requests and membership-plan offers for past customers are written and ready, at whatever frequency you choose.</p>
-        </div>
-      </article>
+  <div class="h-pin" id="hpin">
+    <div class="clock" aria-hidden="true">
+      <div class="clock-line"><i id="clockFill"></i></div>
+      <ol><li>7 AM</li><li>7:30 AM</li><li>8 AM</li><li>9:30 AM</li><li>11:30 AM</li><li>12:30 PM</li><li>2 PM</li><li>4 PM</li><li>6 PM</li></ol>
+    </div>
+    <div class="h-track" id="htrack">
+        <article class="panel">
+          <div class="panel-in">
+            <div class="art"></div>
+            <div class="copy">
+              <time>7:00 AM</time>
+              <h3>You're on a job site</h3>
+              <p>You're with a customer, hands full, phone in your pocket. That is exactly when most owners lose leads.</p>
+            </div>
+          </div>
+        </article>
+        <article class="panel">
+          <div class="panel-in">
+            <div class="art"></div>
+            <div class="copy">
+              <time>7:30 AM</time>
+              <h3>New leads get an instant reply</h3>
+              <p>Someone clicks your website or your Google or Meta ad. A workflow trained on your services texts them within seconds, and handles several leads at once to book an appointment.</p>
+            </div>
+          </div>
+        </article>
+        <article class="panel">
+          <div class="panel-in">
+            <div class="art"></div>
+            <div class="copy">
+              <time>8:00 AM</time>
+              <h3>Appointments land on your calendar</h3>
+              <p>Two qualified leads are booked for a follow-up call or inspection, with their details attached.</p>
+            </div>
+          </div>
+        </article>
+        <article class="panel">
+          <div class="panel-in">
+            <div class="art"></div>
+            <div class="copy">
+              <time>9:30 AM</time>
+              <h3>Quotes that went quiet get followed up</h3>
+              <p>Estimates with no response get a polite, well-timed follow-up in your voice, so interested customers don't slip away.</p>
+            </div>
+          </div>
+        </article>
+        <article class="panel">
+          <div class="panel-in">
+            <div class="art"></div>
+            <div class="copy">
+              <time>11:30 AM</time>
+              <h3>The phone rings and someone answers</h3>
+              <p>An AI voice receptionist picks up when you can't, talks to the caller, and books the appointment. It's that natural, and you'll hear it yourself on the call.</p>
+            </div>
+          </div>
+        </article>
+        <article class="panel">
+          <div class="panel-in">
+            <div class="art"></div>
+            <div class="copy">
+              <time>12:30 PM</time>
+              <h3>A briefing arrives over lunch</h3>
+              <p>A short summary on your phone: new leads, bookings made, and anything that needs you.</p>
+            </div>
+          </div>
+        </article>
+        <article class="panel">
+          <div class="panel-in">
+            <div class="art"></div>
+            <div class="copy">
+              <time>2:00 PM</time>
+              <h3>The right person gets sent</h3>
+              <p>If you and one technician are tied up, the system assigns another through Slack or Discord based on your calendar. High-value jobs are escalated to you. All of it is set up around how you already work.</p>
+            </div>
+          </div>
+        </article>
+        <article class="panel">
+          <div class="panel-in">
+            <div class="art"></div>
+            <div class="copy">
+              <time>4:00 PM</time>
+              <h3>One dashboard, the full picture</h3>
+              <p>See open leads, the dollar value of quotes out and in progress, full conversation summaries, and follow-ups you can handle yourself or hand to the AI.</p>
+            </div>
+          </div>
+        </article>
+        <article class="panel">
+          <div class="panel-in">
+            <div class="art"></div>
+            <div class="copy">
+              <time>6:00 PM</time>
+              <h3>Tomorrow's outreach is drafted</h3>
+              <p>Referral requests and membership-plan offers for past customers are written and ready, at whatever frequency you choose.</p>
+            </div>
+          </div>
+        </article>
     </div>
   </div>
 </section>
@@ -202,6 +226,10 @@
   </div>
 </footer>
 
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/animate.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

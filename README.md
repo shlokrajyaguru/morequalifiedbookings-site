@@ -10,8 +10,15 @@ One-page landing site for an AI automation business serving HVAC, plumbing and r
 |---|---|
 | `index.html` | Page content: hero, "a day with it" timeline, services, about, booking |
 | `styles.css` | All styling (colors are CSS variables at the top) |
-| `script.js` | Timeline scroll animation and the booking link (see below) |
+| `script.js` | Booking link (see below) and footer year |
+| `js/scenes.js` | The nine illustrated scenes (people, AI assistant, phone, calendar, dashboard) as inline SVG |
+| `js/animate.js` | Scene animations and the pinned horizontal scroll |
+| `vendor/` | GSAP and ScrollTrigger (animation libraries), included locally so the site has no external dependencies |
 | `assets/shlok.jpg` | Portrait used in the About section |
+
+## Built with
+
+Plain HTML, CSS and JavaScript, plus [GSAP](https://gsap.com) 3 and its ScrollTrigger plugin (free under GSAP's standard license). Illustrations are hand-built SVG, so there are no image files to load besides the portrait.
 
 ## Viewing it locally
 
