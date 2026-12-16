@@ -2,7 +2,7 @@
 
 One-page landing site for an AI automation business serving HVAC, plumbing and roofing companies. Plain HTML, CSS and JavaScript, with no build step.
 
-**Live site:** https://shlokrajyaguru.github.io/morequalifiedbookings-site/
+**Live site:** [https://shlokrajyaguru.github.io/morequalifiedbookings-site/](https://shlokrajyaguru.github.io/morequalifiedbookings-site/)
 
 ## Files
 
