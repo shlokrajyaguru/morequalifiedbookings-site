@@ -56,6 +56,7 @@ p{margin:0 0 1em}
 .panel time{display:block;font-size:clamp(2.2rem,4.5vw,3.4rem);font-weight:750;letter-spacing:-.03em;color:var(--acc);line-height:1;margin-bottom:.5rem;font-variant-numeric:tabular-nums}
 .panel h3{font-size:1.5rem;margin-bottom:.5em}
 .panel p{color:var(--mute);margin:0;max-width:26em}
+.panel mark.say{background:linear-gradient(transparent 58%,#ffd8be 58%);color:var(--ink);font-weight:600;padding:0 2px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .flow{animation:dash 1.4s linear infinite}
 @keyframes dash{to{stroke-dashoffset:-22}}
 
