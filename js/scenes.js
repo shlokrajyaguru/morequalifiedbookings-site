@@ -152,7 +152,7 @@
     pk.data('p1') + pk.data('p2') + pk.ok('p3')));
 
   /* 3 · 9:30 quote follow-up */
-  S.push(wrap('The AI follows up on a quote with no reply and the customer signs',
+  S.push(wrap('The AI follows up on a quote with no reply and sends the contract when the customer says yes',
     blob() + ground(312) + link(150, 215, 258, 170) + link(340, 170, 442, 215) +
     robot('ai', 105, 312) +
     '<g data-k="doc"><g transform="translate(205 64) rotate(-3 65 85)"><rect width="140" height="186" rx="10" fill="#fff" stroke="' + C.ink + '" stroke-width="3"/>' +
