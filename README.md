@@ -24,6 +24,10 @@ Plain HTML, CSS and JavaScript, plus [GSAP](https://gsap.com) 3 and its ScrollTr
 
 Open `index.html` in a browser, or run `python3 -m http.server` in this folder and visit http://localhost:8000.
 
+## Blanks to fill in
+
+Search `index.html` for `class="todo"`. Each yellow-highlighted blank is information only the owner can supply (prices, timeline, testimonial, case study numbers, contact details, privacy policy). Remove the `<mark class="todo">` wrapper when you fill one in, or delete the whole block if you don't want it.
+
 ## Common edits
 
 - **Add online booking:** put your Calendly (or similar) link in `BOOKING_URL` at the top of `script.js`. The booking section then shows the embedded calendar.

@@ -10,4 +10,13 @@ const BOOKING_URL = "";
     box.innerHTML = '<iframe src="' + BOOKING_URL + '" title="Book a call" loading="lazy"></iframe>';
   }
 
+  // "What is one recovered quote worth" calculator
+  const avg = document.getElementById("cAvg"), n = document.getElementById("cN"), out = document.getElementById("cOut");
+  if (avg && n && out) {
+    const calc = () => {
+      const v = Math.max(0, Number(avg.value) || 0) * Math.max(0, Number(n.value) || 0) * 12;
+      out.textContent = "$" + Math.round(v).toLocaleString("en-US");
+    };
+    avg.addEventListener("input", calc); n.addEventListener("input", calc); calc();
+  }
 })();
