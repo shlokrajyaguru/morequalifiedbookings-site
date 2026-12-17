@@ -9,7 +9,7 @@
 <meta property="og:title" content="MoreQualifiedBookingsAI">
 <meta property="og:description" content="Every lead answered. Every quote followed up. More qualified bookings for home service companies.">
 <meta name="theme-color" content="#fafaf7">
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
 
@@ -19,7 +19,6 @@
     <a href="#day">A day with it</a>
     <a href="#services">What you get</a>
     <a href="#how">How it works</a>
-    <a href="#results">Results</a>
     <a href="#faq">FAQ</a>
     <a href="#about">About</a>
   </nav>
@@ -228,7 +227,7 @@
     <h2>Three steps. You keep working the whole time.</h2>
     <ol class="steps">
       <li><span>1</span><h3>Free missed-lead audit</h3><p>A 30-minute call. We map where your leads come from, how fast they get a reply today, and how many quotes are sitting unanswered. You keep the findings either way.</p></li>
-      <li><span>2</span><h3>I build and test it</h3><p>I set everything up around your current phone, calendar and software in about <mark class="todo">[X to Y weeks]</mark>. You approve every message before a customer sees it.</p></li>
+      <li><span>2</span><h3>I build and test it</h3><p>I set everything up around your current phone, calendar and software in 1 to 3 weeks. You approve every message before a customer sees it.</p></li>
       <li><span>3</span><h3>It runs, I maintain it</h3><p>Leads get answered and quotes get followed up. I monitor it, fix what breaks, and send you a report every month showing leads, bookings and recovered quotes.</p></li>
     </ol>
 
@@ -236,18 +235,20 @@
       <div>
         <p class="eyebrow">Pricing</p>
         <h3>Simple, and stated up front</h3>
-        <p>One setup fee to build it, then a flat monthly fee to run and maintain it. Your first month is free, so you see it working before the monthly fee starts.</p>
+        <p>One setup fee to build it, then a monthly fee to run and maintain it. Your first month is free, so you see it working before the monthly fee starts.</p>
+        <p class="fine">Final pricing depends on the scope of your project and any customizations you ask for.</p>
       </div>
       <ul class="price-list">
-        <li><span>Setup</span><b>from <mark class="todo">[$ SETUP PRICE]</mark></b></li>
-        <li><span>Monthly</span><b>from <mark class="todo">[$ MONTHLY PRICE]</mark></b></li>
-        <li><span>Term</span><b><mark class="todo">[MINIMUM TERM / CANCEL POLICY]</mark></b></li>
-        <li><span>Guarantee</span><b><mark class="todo">[GUARANTEE, IF ANY]</mark></b></li>
+        <li><span>Setup</span><b>from $499</b></li>
+        <li><span>Monthly</span><b>from $299</b></li>
+        <li><span>Term</span><b>Month to month, no minimum</b></li>
+        <li><span>Cancel</span><b>Anytime, no charge for the next month</b></li>
       </ul>
     </div>
   </div>
 </section>
 
+<!-- RESULTS: hidden until the testimonial and case study numbers are ready. Remove these comment markers to show it.
 <section id="results" class="section alt">
   <div class="wrap">
     <p class="eyebrow">Results</p>
@@ -270,6 +271,7 @@
     </div>
   </div>
 </section>
+-->
 
 <section id="faq" class="section">
   <div class="wrap narrow">
@@ -278,10 +280,10 @@
     <details><summary>Do I have to switch software?</summary><p>No. I build around what you already use, such as your phone number, calendar and scheduling software. Nothing changes for your customers except faster replies.</p></details>
     <details><summary>What if the AI says something wrong to a customer?</summary><p>It only works from your services, service area, hours and rules, and you approve the message wording before launch. If a question falls outside that, it doesn't guess. It hands the conversation to you or your office and tells the customer someone will follow up.</p></details>
     <details><summary>Will customers know they're talking to AI?</summary><p>It doesn't pretend to be a person. If someone asks, it says it's an automated assistant for your company and offers to get a human.</p></details>
-    <details><summary>Who can see my customer data?</summary><p>Your data stays yours. I use it only to run your system and I never sell or share it. <mark class="todo">[Add specifics: where data is stored, which providers, and what happens to it if we stop working together.]</mark></p></details>
+    <details><summary>Who can see my customer data?</summary><p>Your data stays yours. I use it only to run your system and I never sell or share it.</p></details>
     <details><summary>Is texting my leads legal?</summary><p>The system only messages people who contacted you first or agreed to hear from you, and every text includes a way to opt out. It never cold-calls or cold-texts strangers.</p></details>
-    <details><summary>How much of my time does setup take?</summary><p>About <mark class="todo">[X hours]</mark> total: the audit call, a short onboarding call, and reviewing the messages before launch.</p></details>
-    <details><summary>What if it doesn't work for my shop?</summary><p>Your first month is free, so you can judge it on real leads before paying a monthly fee. <mark class="todo">[Add your cancel policy here.]</mark></p></details>
+    <details><summary>How much of my time does setup take?</summary><p>Very little. There&#39;s the audit call, a short onboarding call, and a review of the messages before launch. Setup takes 1 to 3 weeks and I do the building.</p></details>
+    <details><summary>What if it doesn't work for my shop?</summary><p>Your first month is free, so you can judge it on real leads before paying a monthly fee. After that it&#39;s month to month with no minimum term. Cancel at any point and you won&#39;t be billed for the next month.</p></details>
   </div>
 </section>
 
@@ -310,8 +312,7 @@
     <p class="sub">Book the free 30-minute audit. You'll leave with three numbers: how many leads waited too long, how many calls went unanswered, and how many quotes were never followed up.</p>
     <div class="booking" id="bookingBox">
       <!-- BOOKING: set BOOKING_URL in script.js and this box becomes the booking calendar -->
-      <p id="bookingFallback">Online booking opens soon. Until then, reach me directly:</p>
-      <p class="contact-row"><a class="btn" href="mailto:[YOUR EMAIL]">Email <mark class="todo">[YOUR EMAIL]</mark></a> <a class="link light" href="tel:[YOUR PHONE]">or call / text <mark class="todo">[YOUR PHONE]</mark></a></p>
+      <p id="bookingFallback">Online booking opens soon. Check back shortly.</p>
     </div>
   </div>
 </section>
@@ -320,15 +321,15 @@
 
 <footer>
   <div class="wrap foot">
-    <span>&copy; <span id="yr"></span> MoreQualifiedBookingsAI &middot; <mark class="todo">[YOUR EMAIL]</mark> &middot; <mark class="todo">[YOUR PHONE]</mark></span>
-    <span><a href="#" class="todo-link">Privacy policy <mark class="todo">[ADD PAGE]</mark></a> &middot; <a href="#top">Back to top &uarr;</a></span>
+    <span>&copy; <span id="yr"></span> MoreQualifiedBookingsAI</span>
+    <a href="#top">Back to top &uarr;</a>
   </div>
 </footer>
 
-<script src="vendor/gsap.min.js?v=4"></script>
-<script src="vendor/ScrollTrigger.min.js?v=4"></script>
-<script src="js/scenes.js?v=4"></script>
-<script src="js/animate.js?v=4"></script>
-<script src="script.js?v=4"></script>
+<script src="vendor/gsap.min.js?v=5"></script>
+<script src="vendor/ScrollTrigger.min.js?v=5"></script>
+<script src="js/scenes.js?v=5"></script>
+<script src="js/animate.js?v=5"></script>
+<script src="script.js?v=5"></script>
 </body>
 </html>
