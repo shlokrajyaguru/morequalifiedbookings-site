@@ -39,8 +39,8 @@
       tl.call(function () { cnt.textContent = '0'; }, null, 0);
       tl.to(q(svg, 'ownarm'), { rotation: -22, transformOrigin: '0% 50%', duration: 0.35, yoyo: true, repeat: 17, ease: 'sine.inOut' }, 0);
       tl.to(q(svg, 'fan'), { rotation: 360, transformOrigin: '50% 50%', duration: 8, ease: 'none' }, 0);
-      [0, 1, 2].forEach(function (i) {
-        var t = 1 + i * 1.7;
+      [0, 1].forEach(function (i) {
+        var t = 1 + i * 1.9;
         tl.fromTo(q(svg, 'n' + i), { opacity: 0, y: -10 }, { opacity: 1, y: 0, duration: 0.35 }, t);
         tl.call(function () { cnt.textContent = String(i + 1); }, null, t);
         tl.fromTo(q(svg, 'ph'), { x: 0 }, { x: 3, duration: 0.06, repeat: 7, yoyo: true, ease: 'none' }, t);
@@ -58,9 +58,9 @@
       think(tl, svg, 'ai', 1.7);
       pop(tl, q(svg, 'timer'), 1.9);
       fly(tl, q(svg, 'p3'), [258, 150], [112, 96], 2.5, 0.8);
-      pop(tl, q(svg, 'b1'), 3.3);
+      pop(tl, q(svg, 'b1'), 2.5);
       fly(tl, q(svg, 'p4'), [258, 190], [112, 262], 2.9, 0.8);
-      pop(tl, q(svg, 'b2'), 3.7);
+      pop(tl, q(svg, 'b2'), 2.9);
       bob(tl, q(svg, 'c1'), 3.3, 1); bob(tl, q(svg, 'c2'), 3.7, 1);
       fly(tl, q(svg, 'p5'), [322, 190], [410, 150], 4.6, 0.8);
       fill(tl, q(svg, 'cals1'), 5.4);
@@ -75,7 +75,7 @@
       fly(tl, q(svg, 'p2'), [140, 238], [240, 148], 1.6, 0.9);
       fill(tl, q(svg, 'cals1'), 2.5);
       fly(tl, q(svg, 'p3'), [432, 150], [486, 196], 3.3, 0.8);
-      pop(tl, q(svg, 'bo'), 4.1);
+      pop(tl, q(svg, 'bo'), 3.0);
       bob(tl, q(svg, 'own'), 4.1, 1);
       blink(tl, svg, 'ai', [1.2, 5]);
       pad(tl, 7.5);
@@ -89,9 +89,9 @@
       pop(tl, q(svg, 'b2'), 3.1);
       bob(tl, q(svg, 'c1'), 3.1, 1);
       fly(tl, q(svg, 'p2'), [440, 236], [142, 236], 3.4, 1.1);
-      fly(tl, q(svg, 'p3'), [142, 214], [214, 170], 4.7, 0.6);
-      tl.fromTo(q(svg, 'stamp'), { opacity: 0, scale: 2.2, transformOrigin: '50% 50%' }, { opacity: 1, scale: 1, duration: 0.35, ease: 'back.out(2)' }, 5.3);
-      tl.to(q(svg, 'wait'), { opacity: 0, duration: 0.3 }, 5.3);
+      fly(tl, q(svg, 'p3'), [142, 236], [440, 230], 4.7, 1.0);
+      tl.fromTo(q(svg, 'stamp'), { opacity: 0, scale: 2.2, transformOrigin: '50% 50%' }, { opacity: 1, scale: 1, duration: 0.35, ease: 'back.out(2)' }, 5.9);
+      tl.to(q(svg, 'wait'), { opacity: 0, duration: 0.3 }, 5.9);
       blink(tl, svg, 'ai', [2.8, 6.2]);
       pad(tl, 7.8);
     },
@@ -129,7 +129,7 @@
       think(tl, svg, 'ai', 1.5);
       pop(tl, q(svg, 'busy'), 1.7);
       fly(tl, q(svg, 'p2'), [322, 250], [446, 226], 2.2, 1.0);
-      pop(tl, q(svg, 'b1'), 3.3);
+      pop(tl, q(svg, 'b1'), 2.3);
       bob(tl, q(svg, 't2'), 3.3, 1);
       fly(tl, q(svg, 'p3'), [500, 200], [490, 150], 4.0, 0.8);
       tl.fromTo(q(svg, 'pin'), { y: -34, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: 'bounce.out' }, 4.9);

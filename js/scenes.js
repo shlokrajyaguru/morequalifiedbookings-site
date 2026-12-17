@@ -124,22 +124,21 @@
     '<g data-k="ph"><rect x="56" y="118" width="96" height="176" rx="16" fill="' + C.ink + '"/><rect x="62" y="126" width="84" height="160" rx="11" fill="#fff"/>' +
     txt(104, 146, '9:41', { size: 14, weight: 700 }) +
     '<g data-k="n0"><rect x="67" y="160" width="74" height="26" rx="7" fill="' + C.blob + '"/><circle cx="76" cy="173" r="4" fill="' + C.red + '"/>' + txt(84, 177, 'Missed call', { size: 10, anchor: 'start' }) + '</g>' +
-    '<g data-k="n1"><rect x="67" y="192" width="74" height="26" rx="7" fill="' + C.blob + '"/><circle cx="76" cy="205" r="4" fill="' + C.red + '"/>' + txt(84, 209, 'New lead', { size: 10, anchor: 'start' }) + '</g>' +
-    '<g data-k="n2"><rect x="67" y="224" width="74" height="26" rx="7" fill="' + C.blob + '"/><circle cx="76" cy="237" r="4" fill="' + C.red + '"/>' + txt(84, 241, 'New quote', { size: 10, anchor: 'start' }) + '</g>' +
+    '<g data-k="n1"><rect x="67" y="192" width="74" height="26" rx="7" fill="' + C.blob + '"/><circle cx="76" cy="205" r="4" fill="' + C.red + '"/>' + txt(84, 209, 'Lead email', { size: 10, anchor: 'start' }) + '</g>' +
     '<circle cx="152" cy="118" r="13" fill="' + C.red + '"/>' + txt(152, 123, '0', { size: 13, fill: '#fff', weight: 700, k: 'cnt' }) + '</g>' +
     label(104, 312, 'Unanswered')));
 
   /* 1 · 7:30 instant replies to several leads */
   S.push(wrap('Two customers message a company and an AI assistant replies to both within seconds',
     blob() + ground(312) +
-    link(112, 96, 252, 160) + link(112, 262, 252, 200) + link(326, 170, 400, 140) +
+    link(112, 96, 252, 160) + link(112, 262, 252, 200) + link(326, 170, 404, 150) +
     person('c1', 80, 150, { shirt: C.blue, skin: C.skin[1] }) + person('c2', 80, 312, { shirt: C.green, skin: C.skin[0], hair: '#6b4423' }) +
     chip('ch1', 36, 4, 88, 'Google ad', { fill: C.blue }) + chip('ch2', 22, 166, 116, 'Website form', { fill: C.green }) +
     robot('ai', 290, 250) +
-    chip('timer', 252, 92, 104, 'Replied in 0:12', { fill: C.acc }) +
-    calendar('cal', 404, 70, 140, 130, 'Thursday', [{ t: '10:00', l: '' }, { t: '2:00', l: 'Dana · AC' }, { t: '4:30', l: '' }]) +
-    bubble('b1', 118, 50, 134, ['Hi Dana! Tomorrow', '2 PM work?'], { x: 104, y: 74 }, { side: 'l' }) +
-    bubble('b2', 118, 224, 134, ['Hi Mike, I can book', 'you in. 9 or 11?'], { x: 104, y: 252 }, { side: 'l' }) +
+    chip('timer', 296, 56, 104, 'Replied in 0:12', { fill: C.acc }) +
+    calendar('cal', 404, 96, 140, 130, 'Thursday', [{ t: '11:00', l: '' }, { t: '2:00', l: 'Dana' }, { t: '4:30', l: '' }]) +
+    bubble('b1', 118, 66, 140, ['Hi Dana! Does tomorrow', 'at 2 PM work?'], { x: 268, y: 150 }) +
+    bubble('b2', 336, 236, 134, ['Hi Mike! Would 9 or', '11 work for you?'], { x: 318, y: 226 }, { side: 'l' }) +
     pk.msg('p1') + pk.msg('p2') + pk.msg('p3') + pk.msg('p4') + pk.data('p5')));
 
   /* 2 · 8:00 booked on the calendar */
@@ -147,9 +146,9 @@
     blob() + ground(312) +
     link(150, 200, 238, 150) + link(432, 150, 470, 215) +
     robot('ai', 105, 300) +
-    calendar('cal', 232, 48, 200, 190, 'Thursday', [{ t: '9:00', l: 'Estimate · Rivera' }, { t: '11:30', l: 'Inspection · Cho' }, { t: '2:00', l: '' }]) +
+    calendar('cal', 232, 48, 200, 190, 'Thursday', [{ t: '11:00', l: 'Inspection · Mike' }, { t: '2:00', l: 'Estimate · Dana' }, { t: '4:00', l: '' }]) +
     person('own', 490, 312, { shirt: C.ink, hat: true }) + label(490, 332, 'You') +
-    bubble('bo', 438, 140, 116, ['2 new bookings'], { x: 484, y: 190 }, { fill: C.soft, stroke: C.acc }) +
+    bubble('bo', 28, 112, 128, ['2 new bookings', 'for you!'], { x: 100, y: 196 }, { fill: C.soft, stroke: C.acc }) +
     pk.data('p1') + pk.data('p2') + pk.ok('p3')));
 
   /* 3 · 9:30 quote follow-up */
@@ -159,7 +158,7 @@
     '<g data-k="doc"><g transform="translate(205 64) rotate(-3 65 85)"><rect width="140" height="186" rx="10" fill="#fff" stroke="' + C.ink + '" stroke-width="3"/>' +
     '<rect x="14" y="16" width="52" height="8" rx="4" fill="' + C.ink + '"/><rect x="14" y="36" width="112" height="6" rx="3" fill="' + C.grey + '"/><rect x="14" y="50" width="96" height="6" rx="3" fill="' + C.grey + '"/><rect x="14" y="64" width="104" height="6" rx="3" fill="' + C.grey + '"/>' +
     txt(70, 124, '$8,400', { size: 26, weight: 800 }) + txt(70, 146, 'New HVAC system', { size: 11, fill: C.mute }) +
-    '<g data-k="stamp"><rect x="26" y="150" width="90" height="26" rx="6" fill="none" stroke="' + C.green + '" stroke-width="3"/>' + txt(71, 169, 'SIGNED', { size: 15, fill: C.green, weight: 800 }) + '</g></g></g>' +
+    '<g data-k="stamp"><rect x="14" y="152" width="112" height="26" rx="6" fill="none" stroke="' + C.green + '" stroke-width="3"/>' + txt(70, 170, 'CONTRACT SENT', { size: 12, fill: C.green, weight: 800 }) + '</g></g></g>' +
     chip('wait', 216, 22, 116, 'Sent 3 days ago', { fill: C.grey, color: C.ink }) +
     person('c1', 470, 312, { shirt: C.green, skin: C.skin[2] }) +
     bubble('b1', 20, 98, 150, ['Still interested? Happy', 'to answer questions!'], { x: 86, y: 174 }) +
@@ -195,14 +194,14 @@
   /* 6 · 2:00 dispatch */
   S.push(wrap('The AI assigns a free technician to a job when the owner and another tech are busy',
     blob() + ground(312) + link(285, 140, 285, 160) + link(325, 240, 440, 210) +
-    calendar('cal', 205, 22, 160, 112, 'Thu 2:30', [{ t: '2:30', l: 'Estimate · Park' }, { t: '4:00', l: '' }]) +
+    calendar('cal', 205, 22, 160, 112, 'Thursday', [{ t: '2:00', l: 'Estimate · Dana' }, { t: '4:00', l: '' }]) +
     robot('ai', 285, 312) +
     person('t1', 85, 312, { shirt: C.grey, skin: C.skin[1], hat: true }) + label(85, 332, 'Tech 1') +
     chip('busy', 49, 160, 72, 'Busy', { fill: C.grey, color: C.ink }) +
     person('t2', 480, 312, { shirt: C.green, skin: C.skin[0], hat: true }) + label(480, 332, 'Tech 2') +
     '<g data-k="house"><path d="M440 118 L490 76 L540 118Z" fill="' + C.ink + '"/><rect x="452" y="118" width="76" height="50" fill="#fff" stroke="' + C.ink + '" stroke-width="3"/><rect x="478" y="136" width="22" height="32" fill="' + C.acc + '"/></g>' +
     '<g data-k="pin"><path d="M490 70 C480 56 474 50 474 42 A16 16 0 0 1 506 42 C506 50 500 56 490 70Z" fill="' + C.red + '"/><circle cx="490" cy="42" r="5.5" fill="#fff"/></g>' +
-    bubble('b1', 326, 150, 112, ['Job at 2:30 PM,', 'Park residence'], { x: 466, y: 200 }, { fill: C.soft, stroke: C.acc }) +
+    bubble('b1', 336, 138, 120, ['Estimate at 2 PM,', 'Dana residence'], { x: 316, y: 214 }, { fill: C.soft, stroke: C.acc }) +
     pk.data('p1') + pk.msg('p2') + pk.ok('p3')));
 
   /* 7 · 4:00 dashboard */
@@ -215,11 +214,11 @@
     '<g data-k="t1"><rect x="200" y="70" width="90" height="58" rx="10" fill="' + C.blob + '"/>' + txt(212, 90, 'Leads', { size: 10, anchor: 'start', fill: C.mute }) + txt(212, 116, '0', { size: 22, anchor: 'start', weight: 800, k: 'v1' }) + '</g>' +
     '<g data-k="t2"><rect x="300" y="70" width="90" height="58" rx="10" fill="' + C.soft + '"/>' + txt(312, 90, 'Booked', { size: 10, anchor: 'start', fill: C.mute }) + txt(312, 116, '0', { size: 22, anchor: 'start', weight: 800, fill: C.acc, k: 'v2' }) + '</g>' +
     '<rect x="402" y="70" width="88" height="58" rx="10" fill="' + C.blob + '"/>' + txt(414, 90, 'Techs', { size: 10, anchor: 'start', fill: C.mute }) + '<g data-k="pins"><circle cx="420" cy="108" r="6" fill="' + C.green + '"/><circle cx="446" cy="112" r="6" fill="' + C.green + '"/><circle cx="470" cy="104" r="6" fill="' + C.grey + '"/></g>' +
-    txt(60, 154, 'Leads this week', { size: 10, anchor: 'start', fill: C.mute }) +
+    txt(60, 154, 'Leads this month', { size: 10, anchor: 'start', fill: C.mute }) +
     '<g transform="translate(60 258)"><g data-k="bar0"><rect width="26" height="70" y="-70" rx="5" fill="' + C.grey + '"/></g><g data-k="bar1" transform="translate(40 0)"><rect width="26" height="48" y="-48" rx="5" fill="' + C.grey + '"/></g><g data-k="bar2" transform="translate(80 0)"><rect width="26" height="86" y="-86" rx="5" fill="' + C.grey + '"/></g><g data-k="bar3" transform="translate(120 0)"><rect width="26" height="62" y="-62" rx="5" fill="' + C.grey + '"/></g><g data-k="bar4" transform="translate(160 0)"><rect width="26" height="96" y="-96" rx="5" fill="' + C.acc + '"/></g></g>' +
-    '<g data-k="r0"><rect x="270" y="160" width="220" height="34" rx="9" fill="' + C.blob + '"/><circle cx="288" cy="177" r="9" fill="' + C.blue + '"/>' + txt(304, 181, 'Dana R. · AC repair', { size: 11, anchor: 'start' }) + '<rect x="418" y="168" width="62" height="18" rx="9" fill="' + C.green + '"/>' + txt(449, 181, 'Booked', { size: 10, fill: '#fff' }) + '</g>' +
-    '<g data-k="r1"><rect x="270" y="202" width="220" height="34" rx="9" fill="' + C.blob + '"/><circle cx="288" cy="219" r="9" fill="' + C.green + '"/>' + txt(304, 223, 'Park · New system', { size: 11, anchor: 'start' }) + '<rect x="418" y="210" width="62" height="18" rx="9" fill="' + C.acc + '"/>' + txt(449, 223, 'AI follow-up', { size: 9, fill: '#fff' }) + '</g>' +
-    '<g data-k="r2"><rect x="270" y="244" width="220" height="30" rx="9" fill="' + C.blob + '"/><circle cx="288" cy="259" r="9" fill="' + C.skin[1] + '"/>' + txt(304, 263, 'Cho · Inspection', { size: 11, anchor: 'start' }) + '<rect x="418" y="251" width="62" height="18" rx="9" fill="' + C.grey + '"/>' + txt(449, 264, 'Tomorrow', { size: 10 }) + '</g>' +
+    '<g data-k="r0"><rect x="270" y="160" width="220" height="34" rx="9" fill="' + C.blob + '"/><circle cx="288" cy="177" r="9" fill="' + C.blue + '"/>' + txt(304, 181, 'Dana · Estimate', { size: 11, anchor: 'start' }) + '<rect x="418" y="168" width="62" height="18" rx="9" fill="' + C.green + '"/>' + txt(449, 181, 'Booked', { size: 10, fill: '#fff' }) + '</g>' +
+    '<g data-k="r1"><rect x="270" y="202" width="220" height="34" rx="9" fill="' + C.blob + '"/><circle cx="288" cy="219" r="9" fill="' + C.green + '"/>' + txt(304, 223, '$8,400 system', { size: 11, anchor: 'start' }) + '<rect x="418" y="210" width="62" height="18" rx="9" fill="' + C.acc + '"/>' + txt(449, 223, 'Contract sent', { size: 9, fill: '#fff' }) + '</g>' +
+    '<g data-k="r2"><rect x="270" y="244" width="220" height="30" rx="9" fill="' + C.blob + '"/><circle cx="288" cy="259" r="9" fill="' + C.skin[1] + '"/>' + txt(304, 263, 'Mike · Inspection', { size: 11, anchor: 'start' }) + '<rect x="418" y="251" width="62" height="18" rx="9" fill="' + C.grey + '"/>' + txt(449, 264, 'Booked', { size: 10 }) + '</g>' +
     robot('ai', 520, 328, { scale: .55 }) +
     pk.data('p1') + pk.data('p2') + pk.data('p3')));
 
