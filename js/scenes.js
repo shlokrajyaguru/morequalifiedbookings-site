@@ -113,22 +113,7 @@
 
   var S = [];
 
-  /* 0 · 7:00 on the job, phone piling up */
-  S.push(wrap('An owner repairing an AC unit while his phone collects missed calls',
-    blob() + ground(302) +
-    '<rect x="352" y="204" width="120" height="98" rx="10" fill="#e4e7eb" stroke="' + C.ink + '" stroke-width="3"/>' +
-    '<circle cx="412" cy="253" r="34" fill="#fff" stroke="' + C.ink + '" stroke-width="3"/>' +
-    '<g data-k="fan"><path d="M412 253 L412 224 M412 253 L441 253 M412 253 L412 282 M412 253 L383 253" stroke="' + C.ink + '" stroke-width="5" stroke-linecap="round"/><circle cx="412" cy="253" r="6" fill="' + C.acc + '"/></g>' +
-    '<rect x="364" y="302" width="12" height="10" fill="' + C.ink + '"/><rect x="448" y="302" width="12" height="10" fill="' + C.ink + '"/>' +
-    person('own', 292, 302, { shirt: C.ink, hat: true, arm: true }) + label(292, 326, 'On a job') +
-    '<g data-k="ph"><rect x="56" y="118" width="96" height="176" rx="16" fill="' + C.ink + '"/><rect x="62" y="126" width="84" height="160" rx="11" fill="#fff"/>' +
-    txt(104, 146, '9:41', { size: 14, weight: 700 }) +
-    '<g data-k="n0"><rect x="67" y="160" width="74" height="26" rx="7" fill="' + C.blob + '"/><circle cx="76" cy="173" r="4" fill="' + C.red + '"/>' + txt(84, 177, 'Missed call', { size: 10, anchor: 'start' }) + '</g>' +
-    '<g data-k="n1"><rect x="67" y="192" width="74" height="26" rx="7" fill="' + C.blob + '"/><circle cx="76" cy="205" r="4" fill="' + C.red + '"/>' + txt(84, 209, 'Lead email', { size: 10, anchor: 'start' }) + '</g>' +
-    '<circle cx="152" cy="118" r="13" fill="' + C.red + '"/>' + txt(152, 123, '0', { size: 13, fill: '#fff', weight: 700, k: 'cnt' }) + '</g>' +
-    label(104, 312, 'Unanswered')));
-
-  /* 1 · 7:30 instant replies to several leads */
+  /* 0 · 7:30 instant replies to several leads */
   S.push(wrap('Two customers message a company and an AI assistant replies to both within seconds',
     blob() + ground(312) +
     link(112, 96, 252, 160) + link(112, 262, 252, 200) + link(326, 170, 404, 150) +
@@ -141,7 +126,7 @@
     bubble('b2', 336, 236, 134, ['Hi Mike! Would 9 or', '11 work for you?'], { x: 318, y: 226 }, { side: 'l' }) +
     pk.msg('p1') + pk.msg('p2') + pk.msg('p3') + pk.msg('p4') + pk.data('p5')));
 
-  /* 2 · 8:00 booked on the calendar */
+  /* 1 · 8:00 booked on the calendar */
   S.push(wrap('The AI assistant books two appointments on the owner\'s calendar and tells him',
     blob() + ground(312) +
     link(150, 200, 238, 150) + link(432, 150, 470, 215) +
@@ -151,7 +136,7 @@
     bubble('bo', 28, 112, 128, ['2 new bookings', 'for you!'], { x: 100, y: 196 }, { fill: C.soft, stroke: C.acc }) +
     pk.data('p1') + pk.data('p2') + pk.ok('p3')));
 
-  /* 3 · 9:30 quote follow-up */
+  /* 2 · 9:30 quote follow-up */
   S.push(wrap('The AI follows up on a quote with no reply and sends the contract when the customer says yes',
     blob() + ground(312) + link(150, 215, 258, 170) + link(340, 170, 442, 215) +
     robot('ai', 105, 312) +
@@ -165,7 +150,7 @@
     bubble('b2', 392, 96, 140, ['Yes, let\'s do it!'], { x: 468, y: 200 }, { fill: C.soft, stroke: C.acc }) +
     pk.msg('p1') + pk.msg('p2') + pk.ok('p3')));
 
-  /* 4 · 11:30 AI voice receptionist */
+  /* 3 · 11:30 AI voice receptionist */
   S.push(wrap('A customer calls while the owner is busy and an AI receptionist books the job',
     blob() + ground(312) + link(112, 214, 250, 214) + link(316, 190, 410, 130) +
     person('c1', 70, 312, { shirt: C.blue, skin: C.skin[1] }) +
@@ -178,7 +163,7 @@
     bubble('b2', 172, 100, 160, ['I can get a tech to', 'you at 2 PM. Sound good?'], { x: 285, y: 190 }, { fill: C.soft, stroke: C.acc }) +
     pk.call('p1') + pk.data('p2')));
 
-  /* 5 · 12:30 lunch briefing */
+  /* 4 · 12:30 lunch briefing */
   S.push(wrap('A summary of the morning arrives on the owner\'s phone at lunch',
     blob() + ground(312) + link(462, 220, 432, 160) +
     person('own', 120, 312, { shirt: C.ink, hat: true, skin: C.skin[0] }) + label(120, 332, 'Lunch') +
@@ -191,7 +176,7 @@
     robot('ai', 490, 312, { scale: .9 }) +
     pk.data('p1')));
 
-  /* 6 · 2:00 dispatch */
+  /* 5 · 2:00 dispatch */
   S.push(wrap('The AI assigns a free technician to a job when the owner and another tech are busy',
     blob() + ground(312) + link(285, 140, 285, 160) + link(325, 240, 440, 210) +
     calendar('cal', 205, 22, 160, 112, 'Today', [{ t: '2:00', l: 'Heater · Lee' }, { t: '4:00', l: '' }]) +
@@ -204,7 +189,7 @@
     bubble('b1', 332, 138, 128, ['Heater repair, 2 PM,', 'Lee residence'], { x: 316, y: 214 }, { fill: C.soft, stroke: C.acc }) +
     pk.data('p1') + pk.msg('p2') + pk.ok('p3')));
 
-  /* 7 · 4:00 dashboard */
+  /* 6 · 4:00 dashboard */
   S.push(wrap('A dashboard shows leads, quotes sent, and what the AI is working on',
     blob() +
     '<rect x="44" y="26" width="460" height="256" rx="16" fill="#fff" stroke="' + C.ink + '" stroke-width="3"/>' +
@@ -222,7 +207,7 @@
     robot('ai', 520, 328, { scale: .55 }) +
     pk.data('p1') + pk.data('p2') + pk.data('p3')));
 
-  /* 8 · 6:00 evening outreach drafts */
+  /* 7 · 6:00 evening outreach drafts */
   S.push(wrap('At night the AI drafts referral and membership messages to past customers for the morning',
     blob() + ground(312) + link(150, 240, 248, 120) +
     '<path d="M70 36 A26 26 0 1 0 92 78 A20 20 0 1 1 70 36Z" fill="' + C.ink + '"/><circle cx="118" cy="40" r="3" fill="' + C.acc + '"/><circle cx="46" cy="96" r="2.5" fill="' + C.acc + '"/><circle cx="128" cy="86" r="2" fill="' + C.acc + '"/>' +
