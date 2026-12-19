@@ -8,7 +8,7 @@ const BOOKING_URL = "https://calendly.com/shlok-morequalifiedbookingsai/30min";
   if (BOOKING_URL) {
     const box = document.getElementById("bookingBox");
     const src = BOOKING_URL + "?hide_gdpr_banner=1&primary_color=e8590c";
-    box.innerHTML = '<iframe src="' + src + '" title="Book a free 60-minute audit call" loading="lazy"></iframe>' +
+    box.innerHTML = '<iframe src="' + src + '" title="Book a free 60-minute call" loading="lazy"></iframe>' +
       '<p class="fine">Calendar not loading? <a class="link light" href="' + BOOKING_URL + '" target="_blank" rel="noopener">Open the booking page</a></p>';
   }
 
