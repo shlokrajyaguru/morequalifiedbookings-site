@@ -33,21 +33,7 @@
   }
 
   var scenes = [
-    /* 0 · 7:00 */
-    function (svg, tl) {
-      var cnt = q(svg, 'cnt');
-      tl.call(function () { cnt.textContent = '0'; }, null, 0);
-      tl.to(q(svg, 'ownarm'), { rotation: -22, transformOrigin: '0% 50%', duration: 0.35, yoyo: true, repeat: 17, ease: 'sine.inOut' }, 0);
-      tl.to(q(svg, 'fan'), { rotation: 360, transformOrigin: '50% 50%', duration: 8, ease: 'none' }, 0);
-      [0, 1].forEach(function (i) {
-        var t = 1 + i * 1.9;
-        tl.fromTo(q(svg, 'n' + i), { opacity: 0, y: -10 }, { opacity: 1, y: 0, duration: 0.35 }, t);
-        tl.call(function () { cnt.textContent = String(i + 1); }, null, t);
-        tl.fromTo(q(svg, 'ph'), { x: 0 }, { x: 3, duration: 0.06, repeat: 7, yoyo: true, ease: 'none' }, t);
-      });
-      pad(tl, 6.5);
-    },
-    /* 1 · 7:30 */
+    /* 0 · 7:30 */
     function (svg, tl) {
       var s0 = q(svg, 'cals0'), s2 = q(svg, 'cals2');
       gsap.set([s0, s2], { scaleX: 0, transformOrigin: '0% 50%' });
@@ -67,7 +53,7 @@
       blink(tl, svg, 'ai', [2.4, 6]);
       pad(tl, 8);
     },
-    /* 2 · 8:00 */
+    /* 1 · 8:00 */
     function (svg, tl) {
       gsap.set(q(svg, 'cals2'), { scaleX: 0, transformOrigin: '0% 50%' });
       fly(tl, q(svg, 'p1'), [140, 232], [240, 100], 0.4, 0.9);
@@ -80,7 +66,7 @@
       blink(tl, svg, 'ai', [1.2, 5]);
       pad(tl, 7.5);
     },
-    /* 3 · 9:30 */
+    /* 2 · 9:30 */
     function (svg, tl) {
       tl.fromTo(q(svg, 'doc'), { y: -24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5 }, 0);
       pop(tl, q(svg, 'wait'), 0.6);
@@ -95,7 +81,7 @@
       blink(tl, svg, 'ai', [2.8, 6.2]);
       pad(tl, 7.8);
     },
-    /* 4 · 11:30 */
+    /* 3 · 11:30 */
     function (svg, tl) {
       gsap.set(q(svg, 'cals1'), { scaleX: 0, transformOrigin: '0% 50%' });
       tl.to(q(svg, 'ownarm'), { rotation: -22, transformOrigin: '0% 50%', duration: 0.35, yoyo: true, repeat: 21, ease: 'sine.inOut' }, 0);
@@ -111,7 +97,7 @@
       blink(tl, svg, 'ai', [2.2, 6.4]);
       pad(tl, 8);
     },
-    /* 5 · 12:30 */
+    /* 4 · 12:30 */
     function (svg, tl) {
       fly(tl, q(svg, 'p1'), [462, 240], [420, 170], 0.3, 0.8);
       [0, 1, 2].forEach(function (i) {
@@ -121,7 +107,7 @@
       blink(tl, svg, 'ai', [2, 5]);
       pad(tl, 6.5);
     },
-    /* 6 · 2:00 */
+    /* 5 · 2:00 */
     function (svg, tl) {
       gsap.set(q(svg, 'cals1'), { scaleX: 0, transformOrigin: '0% 50%' });
       fill(tl, q(svg, 'cals0'), 0.2);
@@ -136,7 +122,7 @@
       blink(tl, svg, 'ai', [3, 6.2]);
       pad(tl, 7.8);
     },
-    /* 7 · 4:00 */
+    /* 6 · 4:00 */
     function (svg, tl) {
       var money = function (n) { return '$' + n.toLocaleString('en-US'); }, plain = function (n) { return String(n); };
       var tgt = [[124, 100], [246, 100], [346, 100]];
@@ -157,7 +143,7 @@
       blink(tl, svg, 'ai', [2, 5]);
       pad(tl, 7);
     },
-    /* 8 · 6:00 */
+    /* 7 · 6:00 */
     function (svg, tl) {
       var cy = [66, 134, 202];
       cy.forEach(function (y, i) {
