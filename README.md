@@ -2,7 +2,9 @@
 
 One-page landing site for an AI automation business serving HVAC, plumbing and roofing companies. Plain HTML, CSS and JavaScript, with no build step.
 
-**Live site:** [https://shlokrajyaguru.github.io/morequalifiedbookings-site/](https://shlokrajyaguru.github.io/morequalifiedbookings-site/)
+**Live site:** [https://morequalifiedbookingsai.com](https://morequalifiedbookingsai.com)
+
+**Hosting:** Netlify, deploying automatically from the `main` branch. DNS is at Squarespace Domains (A record `@` to Netlify, CNAME `www` to the Netlify site). Do not move the domain's name servers to Netlify: the Google Workspace email records (MX, SPF, DKIM) live in the Squarespace DNS. The old GitHub Pages address still works but is no longer the primary site.
 
 ## Files
 
