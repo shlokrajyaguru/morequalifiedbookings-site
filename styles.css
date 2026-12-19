@@ -111,7 +111,8 @@ footer{padding:28px 0;border-top:1px solid var(--line);font-size:.9rem;color:var
 .price-list{list-style:none;padding:0;margin:0}
 .price-list li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
 .price-list li:last-child{border:0}
-.price-list span{color:var(--mute)}
+.price-list span{color:var(--mute);flex:none}
+.price-list b{text-align:right}
 .results{display:grid;grid-template-columns:1.1fr 1fr;gap:20px;margin-top:2rem}
 .quote,.case{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px}
 .quote blockquote{margin:0 0 1.2rem;font-size:1.25rem;line-height:1.45;font-weight:550;letter-spacing:-.01em}
