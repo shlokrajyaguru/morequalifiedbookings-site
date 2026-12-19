@@ -124,7 +124,10 @@ summary::after{content:"+";color:var(--acc);font-weight:700;font-size:1.3rem;lin
 details[open] summary::after{content:"\2212"}
 details p{color:var(--mute);margin:.8rem 0 0;max-width:42em}
 .contact-row{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px;margin-top:1.2rem}
-.link.light{color:#fff}
+.link.light{color:#fff;margin-left:4px;text-decoration:underline}
+.contact-line{margin-top:1.6rem;color:#c9ccd2}
+.booking .fine{margin-top:.8rem;color:#c9ccd2}
+.foot a{color:var(--mute)}
 mark.todo{background:#fff3a3;color:#5c4a00;border-radius:4px;padding:0 4px;font-weight:600;font-style:normal}
 .foot{flex-wrap:wrap;gap:10px}
 .foot a{margin-left:0}
