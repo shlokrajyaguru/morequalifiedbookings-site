@@ -24,9 +24,9 @@ Plain HTML, CSS and JavaScript, plus [GSAP](https://gsap.com) 3 and its ScrollTr
 
 Open `index.html` in a browser, or run `python3 -m http.server` in this folder and visit http://localhost:8000.
 
-## Blanks to fill in
+## To do
 
-Search `index.html` for `class="todo"`. Each yellow-highlighted blank is information only the owner can supply (prices, timeline, testimonial, case study numbers, contact details, privacy policy). Remove the `<mark class="todo">` wrapper when you fill one in, or delete the whole block if you don't want it.
+- **Demo recording section:** add an audio clip or video of a sample call to the AI receptionist (a caller phoning a made-up plumbing company). It goes between the timeline and "What you get"; the spot is marked with a `TODO` comment in `index.html`. Once it is live, update the 11:30 AM timeline line that says the demo is heard on a call.
 
 ## Common edits
 
