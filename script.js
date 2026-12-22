@@ -11,7 +11,7 @@ const BOOKING_URL = "https://calendly.com/shlok-morequalifiedbookingsai/30min";
     if (box.querySelector("iframe")) return;
     const f = document.createElement("iframe");
     f.src = BOOKING_URL + "?embed_type=Inline&embed_domain=" + encodeURIComponent(location.hostname) +
-      "&hide_event_type_details=1&hide_gdpr_banner=1&primary_color=1737d8";
+      "&hide_event_type_details=1&hide_gdpr_banner=1&primary_color=e8590c";
     f.title = "Pick a time for a free 15-minute call";
     box.appendChild(f);
   }

@@ -7,7 +7,7 @@ An alternative to the page on `main`, built to get a visitor to the booking cale
 | File | Purpose |
 |---|---|
 | `index.html` | All page text |
-| `styles.css` | All styling (colors are variables at the top; blue is reserved for booking) |
+| `styles.css` | All styling (colors are variables at the top; same palette as the original site) |
 | `script.js` | Calendly calendar, booking pop-up, example conversations |
 | `assets/` | Portraits and the Overpass font (open license included) |
 
