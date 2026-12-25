@@ -3,318 +3,161 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MoreQualifiedBookingsAI | Stop losing HVAC, plumbing and roofing jobs to missed calls</title>
-<meta name="description" content="AI automation for HVAC, plumbing and roofing companies. Reply to every lead in under a minute, never miss a call, follow up on every quote, and book more qualified jobs.">
+<title>MoreQualifiedBookingsAI | Missed calls and old quotes, turned into booked jobs</title>
+<meta name="description" content="An AI assistant for HVAC, plumbing and roofing shops. It texts back missed calls, answers after hours and follows up on old quotes. Book a free 15-minute call.">
 <link rel="icon" href="data:,">
 <meta property="og:title" content="MoreQualifiedBookingsAI">
-<meta property="og:description" content="Every lead answered. Every quote followed up. More qualified bookings for home service companies.">
+<meta property="og:description" content="You're on the job. Your next job still gets booked. For HVAC, plumbing and roofing shops.">
 <meta name="theme-color" content="#fafaf7">
-<link rel="stylesheet" href="styles.css?v=6">
+<link rel="preload" href="assets/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=21">
 </head>
 <body>
 
 <header class="nav" id="top">
   <a class="brand" href="#top">MoreQualifiedBookings<span>AI</span></a>
   <nav aria-label="Sections">
-    <a href="#day">A day with it</a>
-    <a href="#services">What you get</a>
-    <a href="#how">How it works</a>
-    <a href="#faq">FAQ</a>
-    <a href="#about">About</a>
+    <a href="#example">See it work</a>
+    <a href="#price">Price</a>
+    <a href="#faq">Questions</a>
   </nav>
-  <a class="btn btn-sm book-link" href="#book">Get my free audit</a>
+  <a class="btn small" data-book href="https://calendly.com/shlok-morequalifiedbookingsai/30min">Pick a time</a>
 </header>
 
 <main>
 
 <section class="hero">
   <div class="wrap hero-grid">
-    <div>
-      <p class="eyebrow">For HVAC, plumbing and roofing companies</p>
-      <h1>Stop losing jobs to missed calls and quotes nobody followed up on.</h1>
-      <p class="lead">I build and run a system that replies to every new lead in under a minute, answers the phone when you can't, and follows up on every open quote until it's a yes or a no. It works with the software you already use.</p>
-      <div class="cta-row">
-        <a class="btn book-link" href="#book">Get my free missed-lead audit</a>
-        <a class="link" href="#day">See a day with it &darr;</a>
+    <div class="pitch">
+      <p class="who">For HVAC, plumbing and roofing shops</p>
+      <h1>You're on the job. Your next job still gets booked.</h1>
+      <p class="lead">I set up an AI assistant that texts back missed calls, answers after hours, and follows up on quotes that went quiet.</p>
+      <a class="btn hero-btn" data-book href="https://calendly.com/shlok-morequalifiedbookingsai/30min">Pick a time for a free call</a>
+      <p class="under-btn">15 minutes. No pitch deck, no obligation.</p>
+      <div class="host">
+        <img src="assets/shlok-small.jpg" alt="Shlok Rajyaguru" width="144" height="144">
+        <p><b>You'll talk to me, Shlok.</b><br>Georgia Tech engineer. I build it, run it and fix it myself.</p>
       </div>
-      <p class="fine">A 60-minute call. I'll show you how many leads and quotes slipped through last month. No pitch deck, no obligation.</p>
-    </div>
-    <div class="hero-card" aria-hidden="true">
-      <div class="msg in"><b>New lead</b> &middot; Google Ads &middot; AC not cooling</div>
-      <div class="msg out"><b>Reply sent in 0:12</b><br>"Hi Dana, thanks for reaching out. We can get a tech out tomorrow. Does 10am or 2pm work?"</div>
-      <div class="msg ok"><b>Booked</b> &middot; Tomorrow 2:00 PM</div>
-    </div>
-  </div>
-  <div class="wrap">
-    <ul class="proofbar">
-      <li><b>Built by an engineer</b>Georgia Tech aerospace engineering</li>
-      <li><b>Done for you</b>I build it, run it and fix it</li>
-      <li><b>No new software</b>Works around what you use today</li>
-      <li><b>First month free</b>Before monthly payments start</li>
-    </ul>
-  </div>
-</section>
-
-<section id="leak" class="section alt">
-  <div class="wrap">
-    <p class="eyebrow">The problem</p>
-    <h2>You already paid for these leads. Here's where they go.</h2>
-    <div class="cards leak">
-      <div class="card"><h3>The call you couldn't take</h3><p>You're on a roof or under a unit. The caller doesn't leave a voicemail. They call the next company on the list.</p></div>
-      <div class="card"><h3>The form nobody saw until 6 PM</h3><p>A lead comes in from your ad at 9 AM. By the time the office replies, they've booked with whoever answered first.</p></div>
-      <div class="card"><h3>The quote that went quiet</h3><p>You sent the estimate. They meant to reply. Nobody followed up, so a job you'd already won the chance at is gone.</p></div>
-    </div>
-
-    <div class="calc" id="calc">
-      <div>
-        <h3>What is one recovered quote worth to you?</h3>
-        <p class="fine">Use your own numbers. This is simple arithmetic, not a promise of results.</p>
-        <label>Your average quote <span class="inp">$<input id="cAvg" type="number" inputmode="numeric" min="0" step="100" value="8000"></span></label>
-        <label>Quotes recovered per month <span class="inp"><input id="cN" type="number" inputmode="numeric" min="0" step="1" value="1"></span></label>
-      </div>
-      <div class="calc-out">
-        <span class="calc-num" id="cOut">$96,000</span>
-        <span>a year in jobs you were already quoted for</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="day" class="section day">
-  <div class="wrap">
-    <p class="eyebrow">See it in action</p>
-    <h2>A day with it running</h2>
-    <p class="sub">You stay on the job. Everything else keeps moving. Here&#39;s an example day for a shop like yours (the numbers are illustrative). Keep scrolling to follow it.</p>
-  </div>
-
-  <div class="h-pin" id="hpin">
-    <div class="clock" aria-hidden="true">
-      <div class="clock-line"><i id="clockFill"></i></div>
-      <ol><li>7 AM</li><li>7:30 AM</li><li>8 AM</li><li>9:30 AM</li><li>11:30 AM</li><li>12:30 PM</li><li>2 PM</li><li>4 PM</li><li>6 PM</li></ol>
-    </div>
-    <div class="h-track" id="htrack">
-        <article class="panel">
-          <div class="panel-in">
-            <div class="art"></div>
-            <div class="copy">
-              <time>7:00 AM</time>
-              <h3>You're on a job site</h3>
-              <p>You&#39;re mid-repair at 7 AM and your phone stays in your pocket. By the time you look, it shows 2 unanswered items: a missed call and an unread email from a lead.</p>
-            </div>
-          </div>
-        </article>
-        <article class="panel">
-          <div class="panel-in">
-            <div class="art"></div>
-            <div class="copy">
-              <time>7:30 AM</time>
-              <h3>New leads get an instant reply</h3>
-              <p>Dana finds you through a Google ad. Mike fills out your website form. The AI messages both within seconds, and Dana&#39;s reply goes out in 12 seconds. Dana gets offered tomorrow at 2 PM and Mike gets 9 or 11. <mark class="say">The first company to answer usually books the job.</mark></p>
-            </div>
-          </div>
-        </article>
-        <article class="panel">
-          <div class="panel-in">
-            <div class="art"></div>
-            <div class="copy">
-              <time>8:00 AM</time>
-              <h3>Appointments land on your calendar</h3>
-              <p>Two new bookings are on your calendar for tomorrow: an inspection at 11 AM with Mike and an estimate at 2 PM with Dana, each with the customer&#39;s details attached.</p>
-            </div>
-          </div>
-        </article>
-        <article class="panel">
-          <div class="panel-in">
-            <div class="art"></div>
-            <div class="copy">
-              <time>9:30 AM</time>
-              <h3>Quotes that went quiet get followed up</h3>
-              <p>An $8,400 system quote went out 3 days ago with no reply. <mark class="say">The AI follows up in your voice</mark>: &quot;Still interested? Happy to answer questions.&quot; The customer answers &quot;Yes, let&#39;s do it&quot; and the contract is sent out.</p>
-            </div>
-          </div>
-        </article>
-        <article class="panel">
-          <div class="panel-in">
-            <div class="art"></div>
-            <div class="copy">
-              <time>11:30 AM</time>
-              <h3>The phone rings and someone answers</h3>
-              <p>A customer calls with a dead heater while you&#39;re on a job. The AI receptionist answers, qualifies the problem, and books the tech for 2 PM today. <mark class="say">You&#39;ll hear a demo when you book a call with me.</mark></p>
-            </div>
-          </div>
-        </article>
-        <article class="panel">
-          <div class="panel-in">
-            <div class="art"></div>
-            <div class="copy">
-              <time>12:30 PM</time>
-              <h3>A briefing arrives over lunch</h3>
-              <p>One short summary on your phone: 5 new leads today, all replied to. 3 are booked, and 1 needs you: the 7 AM email asking for a $12k system replacement.</p>
-            </div>
-          </div>
-        </article>
-        <article class="panel">
-          <div class="panel-in">
-            <div class="art"></div>
-            <div class="copy">
-              <time>2:00 PM</time>
-              <h3>The right person gets sent</h3>
-              <p>Lee&#39;s heater repair is booked for 2 PM today. You and Tech 1 are both on jobs, so the AI sends Tech 2 through Slack or Discord with the job details and address. Big jobs are escalated to you. <mark class="say">All of it follows how you already work.</mark></p>
-            </div>
-          </div>
-        </article>
-        <article class="panel">
-          <div class="panel-in">
-            <div class="art"></div>
-            <div class="copy">
-              <time>4:00 PM</time>
-              <h3>One dashboard, the full monthly picture</h3>
-              <p>At 4 PM: $48,200 in quotes out, 12 leads, 7 booked, and where each technician is, on one screen. <mark class="say">Every conversation is one tap away, and follow-ups can go to you or the AI.</mark></p>
-            </div>
-          </div>
-        </article>
-        <article class="panel">
-          <div class="panel-in">
-            <div class="art"></div>
-            <div class="copy">
-              <time>6:00 PM</time>
-              <h3>Tomorrow's outreach is drafted</h3>
-              <p>The AI writes 3 messages for tomorrow at 9 AM to past customers: a referral ask, a membership offer and a seasonal tune-up. <mark class="say">You choose how often they go out.</mark></p>
-            </div>
-          </div>
-        </article>
-    </div>
-  </div>
-</section>
-
-<section id="services" class="section alt">
-  <div class="wrap">
-    <p class="eyebrow">What you get</p>
-    <h2>One system. Five things that put more jobs on your schedule.</h2>
-    <div class="cards">
-      <div class="card">
-        <h3>Speed to lead</h3>
-        <p>Every new lead from your website, Google and Meta ads gets a reply in seconds, not hours. The first company to answer usually wins the job.</p>
-      </div>
-      <div class="card">
-        <h3>Missed-call text-back</h3>
-        <p>Can't pick up? The caller gets a text right away and the conversation continues until it's booked.</p>
-      </div>
-      <div class="card">
-        <h3>After-hours AI phone receptionist</h3>
-        <p>Nights, weekends and busy afternoons covered. It answers, qualifies, books, and flags emergencies for you.</p>
-      </div>
-      <div class="card">
-        <h3>Quote follow-up</h3>
-        <p>Estimates you sent that never got a reply are followed up automatically, in your voice, until they say yes or no.</p>
-      </div>
-      <div class="card">
-        <h3>Review requests</h3>
-        <p>After each completed job, happy customers are asked for a review so your Google ranking keeps climbing.</p>
-      </div>
-      <div class="card card-cta">
-        <h3>Not sure where to start?</h3>
-        <p>The free audit shows which of these would recover the most money for your shop.</p>
-        <a class="btn book-link" href="#book">Get my free audit</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="how" class="section">
-  <div class="wrap">
-    <p class="eyebrow">How it works</p>
-    <h2>Three steps. You keep working the whole time.</h2>
-    <ol class="steps">
-      <li><span>1</span><h3>Free missed-lead audit</h3><p>A 60-minute call. We map where your leads come from, how fast they get a reply today, and how many quotes are sitting unanswered. You keep the findings either way.</p></li>
-      <li><span>2</span><h3>I build and test it</h3><p>I set everything up around your current phone, calendar and software in 1 to 3 weeks. You approve every message before a customer sees it.</p></li>
-      <li><span>3</span><h3>It runs, I maintain it</h3><p>Leads get answered and quotes get followed up. I monitor it, fix what breaks, and send you a report every month showing leads, bookings and recovered quotes.</p></li>
-    </ol>
-
-    <div class="pricing">
-      <div>
-        <p class="eyebrow">Pricing</p>
-        <h3>Simple, and stated up front</h3>
-        <p>One setup fee to build it, then a monthly fee to run and maintain it. Your first month is free, so you see it working before the monthly fee starts.</p>
-        <p class="fine">Final pricing depends on the scope of your project and any customizations you ask for.</p>
-      </div>
-      <ul class="price-list">
-        <li><span>Setup</span><b>Starting from $499</b></li>
-        <li><span>Monthly</span><b>Starting from $299</b></li>
-        <li><span>Term</span><b>Month to month, no minimum</b></li>
-        <li><span>Cancel</span><b>Anytime, no charge for the next month</b></li>
+      <ul class="terms">
+        <li>First month free</li>
+        <li>Month to month</li>
+        <li>Keep the software you use now</li>
       </ul>
     </div>
+    <div class="cal" id="book">
+      <h2>Pick a time. It's 15 minutes and free.</h2>
+      <div class="frame" id="heroCal"><p>Loading open times&hellip;</p></div>
+      <p class="alt">Calendar not showing? <a href="https://calendly.com/shlok-morequalifiedbookingsai/30min" target="_blank" rel="noopener">Open it in a new tab</a></p>
+    </div>
   </div>
 </section>
 
-<!-- RESULTS: hidden until the testimonial and case study numbers are ready. Remove these comment markers to show it.
-<section id="results" class="section alt">
+<section class="proof" aria-label="Testimonial">
   <div class="wrap">
-    <p class="eyebrow">Results</p>
-    <h2>What this has done so far</h2>
-    <div class="results">
-      <figure class="quote">
-        <blockquote><mark class="todo">[TESTIMONIAL QUOTE, word for word]</mark></blockquote>
-        <figcaption><b><mark class="todo">[NAME]</mark></b>, <mark class="todo">[TITLE, COMPANY]</mark><br><span class="fine"><mark class="todo">[DISCLOSURE, e.g. "The owner is a family member of Shlok's."]</mark></span></figcaption>
-      </figure>
-      <div class="case">
-        <h3><mark class="todo">[CASE STUDY: client type, e.g. property management company]</mark></h3>
-        <ul class="stats">
-          <li><b><mark class="todo">[#]</mark></b>leads handled in <mark class="todo">[PERIOD]</mark></li>
-          <li><b><mark class="todo">[#]</mark></b>qualified</li>
-          <li><b><mark class="todo">[#]</mark></b>booked calls</li>
-          <li><b><mark class="todo">[#]</mark></b>signed</li>
-        </ul>
-        <p class="fine"><mark class="todo">[One sentence on what was built and for whom. Only real numbers, with the client's permission.]</mark></p>
+    <div class="quotes">
+      <blockquote>&ldquo;We were able to save 70 hours a week by being able to just automate our lead inbound and automatically draft up responses.&rdquo;</blockquote>
+      <blockquote>&ldquo;Our in person tour rate was doubled because of the fast responses generated and sent to prospective renters.&rdquo;</blockquote>
+    </div>
+    <p class="by"><b>Moonstone Rentals LLC</b>, a rental company. Different trade, same problem: leads that need a fast reply.</p>
+  </div>
+</section>
+
+<section class="example" id="example">
+  <div class="wrap ex-grid">
+    <div>
+      <h2>A customer calls. You can't pick up. Watch what happens.</h2>
+      <p class="sub">Choose a call:</p>
+      <div class="picks" role="group" aria-label="Choose a call">
+        <button type="button" data-ex="0" aria-pressed="true">No heat</button>
+        <button type="button" data-ex="1" aria-pressed="false">Leaking pipe</button>
+        <button type="button" data-ex="2" aria-pressed="false">Roof leak</button>
+      </div>
+      <p class="note">Example conversations with made-up customers. Yours will use your services, your hours and wording you approve.</p>
+      <!-- TODO: put the recorded demo call (audio or video) here once it exists. -->
+    </div>
+    <div class="phone">
+      <div class="phone-top"><b id="exWho">Dana</b><span>Text message</span></div>
+      <div class="thread" id="thread" aria-live="polite">
+        <p class="missed">Missed call, 2:14 PM</p>
+        <p class="me">Hi, sorry we missed you. We're out on a job. What's going on?</p>
+        <p class="them">Our heat stopped working this morning.</p>
+        <p class="me">We can help. A tech can come today at 4:00 or tomorrow at 9:00. Which works?</p>
+        <p class="them">Today at 4</p>
+        <p class="done">Booked: heater repair, today 4:00 PM</p>
       </div>
     </div>
   </div>
 </section>
--->
 
-<section id="faq" class="section">
-  <div class="wrap narrow">
-    <p class="eyebrow">Questions owners ask</p>
-    <h2>Before you book</h2>
-    <details><summary>Do I have to switch software?</summary><p>No. I build around what you already use, such as your phone number, calendar and scheduling software. Nothing changes for your customers except faster replies.</p></details>
-    <details><summary>What if the AI says something wrong to a customer?</summary><p>It only works from your services, service area, hours and rules, and you approve the message wording before launch. If a question falls outside that, it doesn't guess. It hands the conversation to you or your office and tells the customer someone will follow up.</p></details>
-    <details><summary>Will customers know they're talking to AI?</summary><p>It doesn't pretend to be a person. If someone asks, it says it's an automated assistant for your company and offers to get a human.</p></details>
-    <details><summary>Who can see my customer data?</summary><p>Your data stays yours. I use it only to run your system and I never sell or share it.</p></details>
-    <details><summary>Is texting my leads legal?</summary><p>The system only messages people who contacted you first or agreed to hear from you, and every text includes a way to opt out. It never cold-calls or cold-texts strangers.</p></details>
-    <details><summary>How much of my time does setup take?</summary><p>Very little. There&#39;s the audit call, a short onboarding call, and a review of the messages before launch. Setup takes 1 to 3 weeks and I do the building.</p></details>
-    <details><summary>What if it doesn't work for my shop?</summary><p>Your first month is free, so you can judge it on real leads before paying a monthly fee. After that it&#39;s month to month with no minimum term. Cancel at any point and you won&#39;t be billed for the next month.</p></details>
+<section class="jobs" id="jobs">
+  <div class="wrap">
+    <h2>What it does for you</h2>
+    <dl>
+      <div><dt>You miss a call</dt><dd>The caller gets a text right away, and the chat goes on until they're booked.</dd></div>
+      <div><dt>Someone calls at night</dt><dd>The AI answers the phone, books the job and flags emergencies for you.</dd></div>
+      <div><dt>A lead comes in from your site or ads</dt><dd>They get a reply in seconds, before they call the next shop.</dd></div>
+      <div><dt>A quote goes quiet</dt><dd>It follows up in your voice until you get a yes or a no.</dd></div>
+      <div><dt>You finish a job</dt><dd>Your customer is asked for a review.</dd></div>
+    </dl>
   </div>
 </section>
 
-<section id="about" class="section">
-  <div class="wrap about">
+<section class="call">
+  <div class="wrap">
+    <h2>What happens on the 15-minute call</h2>
+    <ol>
+      <li><h3>You tell me how leads reach you</h3><p>Calls, web forms, ads, and who answers them now.</p></li>
+      <li><h3>We find where jobs slip away</h3><p>Missed calls, slow replies, or quotes no one chased.</p></li>
+      <li><h3>You hear the AI take a call</h3><p>Then I tell you what I'd set up first and what it would cost.</p></li>
+    </ol>
+    <p class="after">Want to go ahead? I build it in 1 to 3 weeks, and you approve every message before a customer sees it. If not, you still leave knowing where you're losing jobs.</p>
+    <a class="btn" data-book href="https://calendly.com/shlok-morequalifiedbookingsai/30min">Pick a time for a free call</a>
+  </div>
+</section>
+
+<section class="price" id="price">
+  <div class="wrap">
+    <h2>The price, up front</h2>
+    <div class="nums">
+      <p><b>$499</b>and up, once, to set it up</p>
+      <p><b>$299</b>and up each month, to run and fix it</p>
+      <p><b>$0</b>monthly fee for your first month</p>
+    </div>
+    <p class="fine">No minimum term. Cancel any time and you won't be billed for the next month. Your final price depends on what you need built.</p>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
     <img src="assets/shlok.jpg" alt="Portrait of Shlok Rajyaguru" width="720" height="900" loading="lazy">
     <div>
-      <p class="eyebrow">About me</p>
-      <h2>Hi, I'm Shlok.</h2>
-      <p>I'm an aerospace engineering graduate of Georgia Tech. I work in the semiconductor industry and part-time as an AI solutions architect at PepperAI.</p>
-      <p>When I talk with HVAC and home service owners, I hear the same thing: they miss calls and stop following up on quotes because they're busy doing the actual work. Meanwhile, customers now ask an AI chatbot to find them a technician and go with the first answer, which makes being quick to respond and easy to find matter more than ever.</p>
-      <p>Large private-equity-backed groups are rolling up home service companies and using AI to run them lean. I want independent, owner-operated shops to have the same advantage, so their only headache is the work itself.</p>
-      <ul class="creds">
-        <li>Georgia Tech, Aerospace Engineering</li>
-        <li>Semiconductor industry</li>
-        <li>AI solutions architect, PepperAI</li>
-      </ul>
-      <p class="fine">Fully remote. I work with owners anywhere in the country.</p>
+      <h2>Why I do this</h2>
+      <p>Big, investor-owned groups are buying up home service companies and using AI to run them lean. I want owner-run shops to have the same tools.</p>
+      <p>The owners I talk to all say the same thing. They miss calls and stop chasing quotes because they're busy doing the work.</p>
+      <p>I studied aerospace engineering at Georgia Tech. I work in the semiconductor industry, and part-time as an AI solutions architect at PepperAI.</p>
+      <p>Have a question first? Email me at <a href="mailto:shlok@morequalifiedbookingsai.com">shlok@morequalifiedbookingsai.com</a>.</p>
     </div>
   </div>
 </section>
 
-<section id="book" class="section book">
-  <div class="wrap">
-    <h2>Find out how many jobs you're missing</h2>
-    <p class="sub">Book the free 60-minute audit. You'll leave with three numbers: how many leads waited too long, how many calls went unanswered, and how many quotes were never followed up.</p>
-    <div class="booking" id="bookingBox">
-      <!-- BOOKING: set BOOKING_URL in script.js and this box becomes the booking calendar -->
-      <p id="bookingFallback"><a class="btn" href="https://calendly.com/shlok-morequalifiedbookingsai/30min" target="_blank" rel="noopener">Book my free audit</a></p>
+<section class="faq" id="faq">
+  <div class="wrap faq-grid">
+    <h2>Questions owners ask</h2>
+    <div>
+      <details open><summary>What if the AI says something wrong?</summary><p>It only works from your services, hours and rules. If a question falls outside that, it doesn't guess. It hands the customer to you.</p></details>
+      <details><summary>Do I have to switch software?</summary><p>No. I build around the phone number, calendar and software you already have.</p></details>
+      <details><summary>Will customers know it's AI?</summary><p>It doesn't pretend to be a person. If someone asks, it says so and offers to get a human.</p></details>
+      <details><summary>Is it legal to text my leads?</summary><p>It only messages people who contacted you first or agreed to hear from you. Every text includes a way to opt out.</p></details>
+      <details><summary>Who sees my customer data?</summary><p>Your data stays yours. I use it only to run your system, and I never sell or share it.</p></details>
     </div>
-    <p class="fine contact-line">Prefer email? <a class="link light" href="mailto:shlok@morequalifiedbookingsai.com">shlok@morequalifiedbookingsai.com</a></p>
+  </div>
+</section>
+
+<section class="last">
+  <div class="wrap">
+    <h2>Find out where you're losing jobs.</h2>
+    <a class="btn" data-book href="https://calendly.com/shlok-morequalifiedbookingsai/30min">Pick a time for a free call</a>
+    <p class="under-btn">15 minutes. No pitch deck, no obligation.</p>
   </div>
 </section>
 
@@ -322,15 +165,17 @@
 
 <footer>
   <div class="wrap foot">
-    <span>&copy; <span id="yr"></span> MoreQualifiedBookingsAI &middot; <a href="mailto:shlok@morequalifiedbookingsai.com">shlok@morequalifiedbookingsai.com</a></span>
-    <a href="#top">Back to top &uarr;</a>
+    <span>&copy; <span id="yr">2026</span> MoreQualifiedBookingsAI</span>
+    <a href="mailto:shlok@morequalifiedbookingsai.com">shlok@morequalifiedbookingsai.com</a>
   </div>
 </footer>
 
-<script src="vendor/gsap.min.js?v=6"></script>
-<script src="vendor/ScrollTrigger.min.js?v=6"></script>
-<script src="js/scenes.js?v=6"></script>
-<script src="js/animate.js?v=6"></script>
-<script src="script.js?v=7"></script>
+<dialog id="dlg" aria-labelledby="dlgT">
+  <div class="dlg-top"><h2 id="dlgT">Pick a time. It's 15 minutes and free.</h2><button type="button" id="dlgX" aria-label="Close">&times;</button></div>
+  <div class="frame" id="dlgCal"><p>Loading open times&hellip;</p></div>
+  <p class="alt">Calendar not showing? <a href="https://calendly.com/shlok-morequalifiedbookingsai/30min" target="_blank" rel="noopener">Open it in a new tab</a></p>
+</dialog>
+
+<script src="script.js?v=21"></script>
 </body>
 </html>

@@ -1,40 +1,30 @@
-# MoreQualifiedBookingsAI website
+# MoreQualifiedBookingsAI website (competing version)
 
-One-page landing site for an AI automation business serving HVAC, plumbing and roofing companies. Plain HTML, CSS and JavaScript, with no build step.
-
-**Live site:** [https://shlokrajyaguru.github.io/morequalifiedbookings-site/](https://shlokrajyaguru.github.io/morequalifiedbookings-site/)
+An alternative to the page on `main`, built to get a visitor to the booking calendar faster. Plain HTML, CSS and JavaScript with no build step.
 
 ## Files
 
 | File | Purpose |
 |---|---|
-| `index.html` | Page content: hero, "a day with it" timeline, services, about, booking |
-| `styles.css` | All styling (colors are CSS variables at the top) |
-| `script.js` | Booking link (see below) and footer year |
-| `js/scenes.js` | The nine illustrated scenes (people, AI assistant, phone, calendar, dashboard) as inline SVG |
-| `js/animate.js` | Scene animations and the pinned horizontal scroll |
-| `vendor/` | GSAP and ScrollTrigger (animation libraries), included locally so the site has no external dependencies |
-| `assets/shlok.jpg` | Portrait used in the About section |
+| `index.html` | All page text |
+| `styles.css` | All styling (colors are variables at the top; same palette as the original site) |
+| `script.js` | Calendly calendar, booking pop-up, example conversations |
+| `assets/` | Portraits and the Overpass font (open license included) |
 
-## Built with
+## How booking works
 
-Plain HTML, CSS and JavaScript, plus [GSAP](https://gsap.com) 3 and its ScrollTrigger plugin (free under GSAP's standard license). Illustrations are hand-built SVG, so there are no image files to load besides the portrait.
+- Wide screens show the Calendly calendar in the first screen.
+- Every booking button opens the calendar in a pop-up, so the visitor never loses their place.
+- Phones load the calendar only when a button is tapped. The header button stays on screen the whole way down. (A bottom bar was avoided because the "Powered by Netlify" badge sits there and would cover it.)
+- If JavaScript is off, the buttons link straight to Calendly.
+
+If the Calendly link changes, update `BOOKING_URL` in `script.js` and the Calendly links in `index.html`.
+
+## To do
+
+- **Demo recording:** add an audio clip or video of a sample call to the AI receptionist. The spot is marked with a `TODO` comment in the example section of `index.html`.
+- **Phone number:** add one to the header and footer when there is a business line.
 
 ## Viewing it locally
 
-Open `index.html` in a browser, or run `python3 -m http.server` in this folder and visit http://localhost:8000.
-
-## Blanks to fill in
-
-Search `index.html` for `class="todo"`. Each yellow-highlighted blank is information only the owner can supply (prices, timeline, testimonial, case study numbers, contact details, privacy policy). Remove the `<mark class="todo">` wrapper when you fill one in, or delete the whole block if you don't want it.
-
-## Common edits
-
-- **Add online booking:** put your Calendly (or similar) link in `BOOKING_URL` at the top of `script.js`. The booking section then shows the embedded calendar.
-- **Add a testimonial:** needs the quote, name, title and permission. If the person is a relative, say so next to the quote.
-- **Add contact info:** edit the footer and booking section in `index.html`.
-- **Change the accent color:** edit `--acc` in `styles.css`.
-
-## Hosting
-
-GitHub Pages, served from the `main` branch root. Changes pushed to `main` go live in about a minute. To use a custom domain later, add it under Settings > Pages and point the domain's DNS to GitHub.
+Run `python3 -m http.server` in this folder and visit http://localhost:8000.
