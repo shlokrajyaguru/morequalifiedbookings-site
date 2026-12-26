@@ -80,6 +80,7 @@ dd{margin:0;font-size:1.15rem;color:var(--soft)}
 
 .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:32px}
 .nums p{font-size:1.1rem;color:var(--soft)}
+.nums span{display:block;margin-bottom:6px;font-weight:700;color:var(--ink)}
 .nums b{display:block;font-size:clamp(3rem,6vw,4.6rem);line-height:1;font-weight:850;letter-spacing:-.04em;color:var(--ink);margin-bottom:6px}
 .fine{margin-top:28px;color:var(--soft);max-width:44em}
 
