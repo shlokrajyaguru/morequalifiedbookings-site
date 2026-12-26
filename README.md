@@ -8,7 +8,7 @@ An alternative to the page on `main`, built to get a visitor to the booking cale
 |---|---|
 | `index.html` | All page text |
 | `styles.css` | All styling (colors are variables at the top; same palette as the original site) |
-| `script.js` | Calendly calendar, booking pop-up, demo videos, example conversations |
+| `script.js` | Calendly calendar, booking pop-up, demo videos |
 | `assets/` | Portraits, video pictures and the Overpass font (open license included) |
 
 ## How booking works

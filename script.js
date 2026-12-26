@@ -64,25 +64,4 @@ const BOOKING_URL = "https://calendly.com/shlok-morequalifiedbookingsai/30min";
     });
     link.closest("article").querySelectorAll("[data-at]").forEach((b) => b.addEventListener("click", () => play(b.dataset.at)));
   });
-
-  // Example conversations (made up).
-  const talks = [
-    ["Dana", "2:14 PM", "Our heat stopped working this morning.", "We can help. A tech can come today at 4:00 or tomorrow at 9:00. Which works?", "Today at 4", "Booked: heater repair, today 4:00 PM"],
-    ["Mike", "10:32 AM", "There's water under my kitchen sink.", "Turn the valve under the sink to the right to stop it. We can be there today at 1:00 or 3:30.", "1 works, thanks", "Booked: sink leak, today 1:00 PM"],
-    ["Lee", "7:48 PM", "I found a wet spot on the ceiling after the rain.", "We can check the roof tomorrow at 8:00 or 11:00. Which is better?", "11 please", "Booked: roof inspection, tomorrow 11:00 AM"]
-  ];
-  const thread = $("thread"), picks = document.querySelectorAll("[data-ex]");
-  picks.forEach((b) => b.addEventListener("click", () => {
-    const t = talks[b.dataset.ex];
-    picks.forEach((p) => p.setAttribute("aria-pressed", p === b));
-    $("exWho").textContent = t[0];
-    const rows = [["missed", "Missed call, " + t[1]], ["me", "Hi, sorry we missed you. We're out on a job. What's going on?"],
-      ["them", t[2]], ["me", t[3]], ["them", t[4]], ["done", t[5]]];
-    thread.classList.add("play");
-    thread.replaceChildren(...rows.map(([c, s], i) => {
-      const p = document.createElement("p");
-      p.className = c; p.textContent = s; p.style.setProperty("--i", i);
-      return p;
-    }));
-  }));
 })();
