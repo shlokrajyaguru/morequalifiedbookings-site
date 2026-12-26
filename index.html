@@ -10,7 +10,7 @@
 <meta property="og:description" content="You're on the job. Your next job still gets booked. For HVAC, plumbing and roofing shops.">
 <meta name="theme-color" content="#fafaf7">
 <link rel="preload" href="assets/overpass.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=21">
+<link rel="stylesheet" href="styles.css?v=22">
 </head>
 <body>
 
@@ -34,6 +34,7 @@
       <p class="lead">I set up an AI assistant that texts back missed calls, answers after hours, and follows up on quotes that went quiet.</p>
       <a class="btn hero-btn" data-book href="https://calendly.com/shlok-morequalifiedbookingsai/30min">Pick a time for a free call</a>
       <p class="under-btn">15 minutes. No pitch deck, no obligation.</p>
+      <p class="watch"><a href="#example">Watch it book a job first</a></p>
       <div class="host">
         <img src="assets/shlok-small.jpg" alt="Shlok Rajyaguru" width="144" height="144">
         <p><b>You'll talk to me, Shlok.</b><br>Georgia Tech engineer. I build it, run it and fix it myself.</p>
@@ -63,9 +64,40 @@
 </section>
 
 <section class="example" id="example">
+  <div class="wrap">
+    <h2>Watch it book a job</h2>
+    <p class="demo-lead">Real recordings of the AI at work, for a plumbing company I made up.</p>
+    <div class="demos">
+      <article>
+        <a class="video" data-video="wVQIrsBJH50" data-title="Demo: website chat that books the job" href="https://www.youtube.com/watch?v=wVQIrsBJH50" target="_blank" rel="noopener" aria-label="Play demo: website chat that books the job, 6 minutes">
+          <img src="assets/demo-text-back.jpg" alt="" width="1120" height="630" loading="lazy">
+          <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+          <span class="time" aria-hidden="true">6 min</span>
+        </a>
+        <h3>Website chat that books the job</h3>
+        <p>A customer asks about a clogged toilet. The AI answers, books a time, emails the owner and texts the customer.</p>
+        <div class="jumps" role="group" aria-label="Skip to a part of the video">
+          <span>Skip to:</span>
+          <button type="button" data-at="190">Job gets booked</button>
+          <button type="button" data-at="223">Owner gets the email</button>
+          <button type="button" data-at="305">Customer gets the text</button>
+        </div>
+      </article>
+      <!-- TODO: voice receptionist video. When the new YouTube link is ready, replace the .soon box with an
+           <a class="video"> like the one above (video ID in data-video, picture in assets/). -->
+      <article>
+        <div class="soon">
+          <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
+          <span>Video coming soon</span>
+        </div>
+        <h3>AI receptionist that takes the call</h3>
+        <p>A customer calls after hours. The AI answers, books the repair and emails the owner a summary.</p>
+      </article>
+    </div>
+  </div>
   <div class="wrap ex-grid">
     <div>
-      <h2>A customer calls. You can't pick up. Watch what happens.</h2>
+      <h2>Missed a call? It texts them back.</h2>
       <p class="sub">Choose a call:</p>
       <div class="picks" role="group" aria-label="Choose a call">
         <button type="button" data-ex="0" aria-pressed="true">No heat</button>
@@ -73,7 +105,6 @@
         <button type="button" data-ex="2" aria-pressed="false">Roof leak</button>
       </div>
       <p class="note">Example conversations with made-up customers. Yours will use your services, your hours and wording you approve.</p>
-      <!-- TODO: put the recorded demo call (audio or video) here once it exists. -->
     </div>
     <div class="phone">
       <div class="phone-top"><b id="exWho">Dana</b><span>Text message</span></div>
@@ -176,6 +207,6 @@
   <p class="alt">Calendar not showing? <a href="https://calendly.com/shlok-morequalifiedbookingsai/30min" target="_blank" rel="noopener">Open it in a new tab</a></p>
 </dialog>
 
-<script src="script.js?v=21"></script>
+<script src="script.js?v=22"></script>
 </body>
 </html>

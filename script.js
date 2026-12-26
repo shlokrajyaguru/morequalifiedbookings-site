@@ -35,6 +35,32 @@ const BOOKING_URL = "https://calendly.com/shlok-morequalifiedbookingsai/30min";
     dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
   }
 
+  // Demo videos. YouTube loads only after a click, so it never slows the page down.
+  // Without JavaScript the picture links to the video on YouTube.
+  document.querySelectorAll("[data-video]").forEach((link) => {
+    const { video, title } = link.dataset;
+    const player = document.createElement("div");
+    player.className = "video";
+    const play = (at) => {
+      const f = document.createElement("iframe");
+      f.referrerPolicy = "strict-origin-when-cross-origin"; // YouTube shows error 153 without a referrer
+      f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      f.allowFullscreen = true;
+      f.title = title;
+      f.src = "https://www.youtube-nocookie.com/embed/" + video + "?autoplay=1&playsinline=1&rel=0&start=" + at;
+      player.replaceChildren(f);
+      if (link.isConnected) link.replaceWith(player);
+      f.focus({ preventScroll: true });
+      player.scrollIntoView({ block: "nearest" });
+    };
+    link.addEventListener("click", (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      play(0);
+    });
+    link.closest("article").querySelectorAll("[data-at]").forEach((b) => b.addEventListener("click", () => play(b.dataset.at)));
+  });
+
   // Example conversations (made up).
   const talks = [
     ["Dana", "2:14 PM", "Our heat stopped working this morning.", "We can help. A tech can come today at 4:00 or tomorrow at 9:00. Which works?", "Today at 4", "Booked: heater repair, today 4:00 PM"],
