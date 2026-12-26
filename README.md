@@ -8,8 +8,8 @@ An alternative to the page on `main`, built to get a visitor to the booking cale
 |---|---|
 | `index.html` | All page text |
 | `styles.css` | All styling (colors are variables at the top; same palette as the original site) |
-| `script.js` | Calendly calendar, booking pop-up, example conversations |
-| `assets/` | Portraits and the Overpass font (open license included) |
+| `script.js` | Calendly calendar, booking pop-up, demo videos |
+| `assets/` | Portraits, video pictures and the Overpass font (open license included) |
 
 ## How booking works
 
@@ -20,9 +20,18 @@ An alternative to the page on `main`, built to get a visitor to the booking cale
 
 If the Calendly link changes, update `BOOKING_URL` in `script.js` and the Calendly links in `index.html`.
 
+## Demo videos
+
+The videos are on YouTube and play inside the page. Each one is an `<a class="video">` in `index.html`:
+
+- `data-video` is the YouTube ID. Also change it in the `href`.
+- The picture is a file in `assets/` (1120 x 630).
+- The buttons below it start the video at `data-at` seconds. If the video is cut again, update those times.
+
+Videos must be Public or Unlisted on YouTube. Private videos don't play here.
+
 ## To do
 
-- **Demo recording:** add an audio clip or video of a sample call to the AI receptionist. The spot is marked with a `TODO` comment in the example section of `index.html`.
 - **Phone number:** add one to the header and footer when there is a business line.
 
 ## Viewing it locally
