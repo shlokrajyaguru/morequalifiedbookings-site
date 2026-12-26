@@ -32,7 +32,6 @@ Videos must be Public or Unlisted on YouTube. Private videos don't play here.
 
 ## To do
 
-- **Voice receptionist video:** the second box in the demo section says "Video coming soon". A `TODO` comment in `index.html` shows how to add the video.
 - **Phone number:** add one to the header and footer when there is a business line.
 
 ## Viewing it locally

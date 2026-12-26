@@ -37,11 +37,15 @@ const BOOKING_URL = "https://calendly.com/shlok-morequalifiedbookingsai/30min";
 
   // Demo videos. YouTube loads only after a click, so it never slows the page down.
   // Without JavaScript the picture links to the video on YouTube.
+  let stopOther = null; // puts the picture back on the video that was playing
   document.querySelectorAll("[data-video]").forEach((link) => {
     const { video, title } = link.dataset;
     const player = document.createElement("div");
     player.className = "video";
+    const stop = () => { player.replaceChildren(); player.replaceWith(link); };
     const play = (at) => {
+      if (stopOther && stopOther !== stop) stopOther();
+      stopOther = stop;
       const f = document.createElement("iframe");
       f.referrerPolicy = "strict-origin-when-cross-origin"; // YouTube shows error 153 without a referrer
       f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
